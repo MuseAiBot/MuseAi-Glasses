@@ -1,0 +1,7 @@
+[
+  "tests/test_curation.py::test_default_is_quarantine",
+  "tests/test_curation.py::test_explicit_keep",
+  "tests/test_curation.py::test_sensitive_is_quarantine",
+  "tests/test_ingest.py::test_scan_media",
+  "tests/test_sync_rules.py::test_sync_requires_connection_and_permission"
+]
