@@ -1,5 +1,7 @@
 # Muse AI Glasses
 
+<img width="896" height="504" alt="Muse AI Glasses commercial GIF" src="https://github.com/user-attachments/assets/bf30c667-1f96-432d-ba40-5defbec7d5c0" />
+
 > A privacy-first, phone-mediated media pipeline that helps you inspect captures quickly and keep only what matters.
 
 ![Python >=3.10](https://img.shields.io/badge/python-%3E%3D3.10-3776AB?logo=python&logoColor=white) ![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-5B46D8)
