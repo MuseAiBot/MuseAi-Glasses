@@ -1,0 +1,12 @@
+{
+  "default_action": "quarantine",
+  "retain_if": {
+    "important": true,
+    "explicitly_kept": true,
+    "user_tag": ["keep", "important", "memory"]
+  },
+  "delete_after_days": 7,
+  "quarantine_after_days": 30,
+  "never_auto_delete_extensions": [".dng"],
+  "sensitive_tags": ["private", "medical", "financial", "document"]
+}

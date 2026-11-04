@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: muse-ai-glasses
+Version: 0.1.0
+Summary: Privacy-first phone-mediated media pipeline for Muse AI Glasses
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

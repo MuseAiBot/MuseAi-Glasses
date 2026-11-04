@@ -1,0 +1,2 @@
+[console_scripts]
+muse-glasses = muse_glasses.cli:main
