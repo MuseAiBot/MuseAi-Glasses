@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Glasses&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Glasses banner" />
+# MuseAi-Glasses
+> Muse AI Glasses — a privacy-first, phone-mediated media pipeline to inspect captures quickly and keep only what matters.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # Muse AI Glasses
 
 <img width="896" height="504" alt="Muse AI Glasses commercial GIF" src="https://github.com/user-attachments/assets/bf30c667-1f96-432d-ba40-5defbec7d5c0" />
