@@ -1,6 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Glasses&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Glasses banner" />
 # MuseAi-Glasses
+![Muse AI Glasses hero banner](assets/hero.svg)
 > Muse AI Glasses — a privacy-first, phone-mediated media pipeline to inspect captures quickly and keep only what matters.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
