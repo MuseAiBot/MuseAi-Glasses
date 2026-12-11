@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Glasses
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Glasses — a privacy-first, phone-mediated media pipeline to inspect captures quickly and keep only what matters."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Glasses"
+url: "https://museaibot.github.io/MuseAi-Glasses/"
+license: MIT
+keywords:
+  - glasses
+  - muse-ai
+  - museaibot
